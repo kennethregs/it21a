@@ -1,4 +1,4 @@
-class Person{
+class person {
     
     constructor(name,age,occupation){
         this.name = name;
@@ -18,7 +18,7 @@ class Person{
     }
 }
 
-const Person1 = new Person("Coco Martin",24,"Masahista");
+const person1 = new person("Coco Martin",24,"Masahista");
 
-Person1.getName();
-Person1.displayInfo();
+person1.getName();
+person1.displayInfo();
